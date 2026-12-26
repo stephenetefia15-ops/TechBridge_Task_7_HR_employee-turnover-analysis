@@ -2,11 +2,11 @@
 
 Excel project from my TechBridge Data Analytics Internship.
 
-![HR dashboard](HR%20dashboard.JPEG)
+![HR dashboard](HR%20dashboard.jpeg)
 
 ## Key Insights
 
-![Key insights](key%20insight.JPEG)
+![Key insights](key%20insight.jpeg)
 [Download the Excel analysis](TechBridge_Task_7_HR_employee-turnover-analysis.xlsx)
 
 ## What I did
